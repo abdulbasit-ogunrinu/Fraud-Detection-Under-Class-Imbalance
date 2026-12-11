@@ -1,0 +1,8 @@
+{
+  "threshold": 0.06845322251319885,
+  "cfp": 25.0,
+  "loss_factor": 1.0,
+  "model": "xgboost",
+  "strategy": "none",
+  "val_pr_auc": 0.8863283035602623
+}

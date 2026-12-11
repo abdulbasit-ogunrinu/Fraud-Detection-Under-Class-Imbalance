@@ -1,0 +1,7 @@
+check,count
+Fraud with Amount = 0,25
+Fraud below 1 EUR,66
+Fraud above 1000 EUR,9
+Legitimate above 1000 EUR,2926
+Fraud in first 24h,272
+Fraud in last 24h,201

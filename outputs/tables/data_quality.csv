@@ -1,0 +1,16 @@
+check,value
+raw_rows,284807.0
+raw_columns,31.0
+raw_fraud,492.0
+missing_cells,0.0
+duplicate_rows,1081.0
+duplicate_fraud_rows,19.0
+zero_amount_rows,1825.0
+negative_amount_rows,0.0
+time_min_seconds,0.0
+time_max_seconds,172792.0
+time_span_hours,47.99777777777778
+clean_rows,283726.0
+clean_fraud,473.0
+clean_prevalence_pct,0.1667101358352777
+dropped_rows,1081.0

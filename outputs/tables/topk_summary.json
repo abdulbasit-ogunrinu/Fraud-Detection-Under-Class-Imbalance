@@ -1,0 +1,9 @@
+{
+  "test_transactions": 56746,
+  "test_frauds": 95,
+  "prevalence_pct": 0.16741268107003138,
+  "test_span_days": 1.9998148679733276,
+  "top10_frauds": 10,
+  "top50_frauds": 49,
+  "top100_frauds": 77
+}

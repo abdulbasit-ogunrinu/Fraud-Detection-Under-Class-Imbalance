@@ -1,0 +1,19 @@
+{
+  "experiments": 20,
+  "models": [
+    "logistic",
+    "random_forest",
+    "xgboost",
+    "lightgbm"
+  ],
+  "strategies": [
+    "none",
+    "class_weight",
+    "undersample",
+    "oversample",
+    "smote"
+  ],
+  "total_seconds": 1088.0235136999997,
+  "winner": "lightgbm__oversample",
+  "seed": 42
+}

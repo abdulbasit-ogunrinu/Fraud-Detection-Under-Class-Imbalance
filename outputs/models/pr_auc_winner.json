@@ -1,0 +1,6 @@
+{
+  "model": "lightgbm",
+  "strategy": "oversample",
+  "val_pr_auc": 0.8863526793225223,
+  "test_pr_auc": 0.823688622627923
+}

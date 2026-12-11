@@ -1,0 +1,5 @@
+column,dtype,description,notes
+Time,float,"Seconds elapsed since the first transaction (0–172,792 s ≈ 48 h).",Numeric; not a wall-clock timestamp.
+V1–V28,float,Anonymised principal components from a PCA transformation of the original transaction features (exact source features undisclosed).,"Numeric, roughly centred and scaled."
+Amount,float,Transaction amount in the dataset's currency (assumed EUR).,Non-negative; heavy right tail.
+Class,int,Ground-truth fraud label.,"1 = fraud, 0 = legitimate."

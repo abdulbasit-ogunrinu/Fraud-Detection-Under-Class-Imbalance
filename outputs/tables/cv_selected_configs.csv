@@ -1,0 +1,4 @@
+model,strategy,val_pr_auc
+lightgbm,oversample,0.8863526793225223
+xgboost,none,0.8863283035602623
+lightgbm,none,0.8845153951225183

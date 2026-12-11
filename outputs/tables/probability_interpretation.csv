@@ -1,0 +1,5 @@
+view,value
+raw mean score of alerts,0.8352315425872803
+isotonic mean score of alerts,0.8493527770042419
+observed precision (fraud rate) of alerts,0.8735632183908046
+overall test prevalence,0.0016741268107003137

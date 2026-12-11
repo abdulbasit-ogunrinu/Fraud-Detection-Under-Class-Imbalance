@@ -1,0 +1,17 @@
+{
+  "raw_rows": 284807,
+  "raw_columns": 31,
+  "raw_fraud": 492,
+  "missing_cells": 0,
+  "duplicate_rows": 1081,
+  "duplicate_fraud_rows": 19,
+  "zero_amount_rows": 1825,
+  "negative_amount_rows": 0,
+  "time_min_seconds": 0.0,
+  "time_max_seconds": 172792.0,
+  "time_span_hours": 47.99777777777778,
+  "clean_rows": 283726,
+  "clean_fraud": 473,
+  "clean_prevalence_pct": 0.1667101358352777,
+  "dropped_rows": 1081
+}

@@ -1,0 +1,7 @@
+{
+  "chronological_threshold": 0.3083535432815552,
+  "chronological_test_pr_auc": 0.8031985700011627,
+  "random_test_pr_auc": 0.8278363660756108,
+  "chronological_test_cost": 3731.1,
+  "random_test_cost": 4061.5500209480524
+}

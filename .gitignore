@@ -1,0 +1,19 @@
+# data
+data/raw/*.csv
+data/processed/*.csv
+data/processed/splits/*.csv
+
+# large generated artefacts
+outputs/models/*.joblib
+outputs/models/*.npy
+outputs/predictions/*.npz
+outputs/logs/*.log
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# report build
+report/technical_report.html
